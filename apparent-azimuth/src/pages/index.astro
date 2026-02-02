@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Footer from '../components/Footer.astro';
+import Carousel from '../components/Carousel.jsx'; 
+---
+
+<Layout title="KW Soluções">
+	<nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md border-b border-slate-100 z-50">
+		<div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+			<a href="/" class="flex items-center"><img src="/logoKW.png" alt="KW Soluções" class="h-12 w-auto" /></a>
+			<div class="hidden md:flex gap-8 text-sm font-medium">
+				<a href="#servicos" class="hover:text-primary transition">Serviços</a>
+				<a href="#marcas" class="hover:text-primary transition">Marcas</a>
+				<a href="https://wa.me/seu-numero" class="text-primary font-bold border-b-2 border-primary">WhatsApp</a>
+			</div>
+		</div>
+	</nav>
+
+	<main class="pt-16">
+		<section class="py-20 lg:py-32 px-6">
+			<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+				<div>
+					<h1 class="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+						Tecnologia que <br/> <span class="text-primary">protege</span> seu world.
+					</h1>
+					<p class="text-lg text-slate-600 mb-10 max-w-md">
+						Instalação profissional de sistemas de segurança com a precisão e confiança que sua família merece.
+					</p>
+					<div class="flex gap-4">
+						<a href="#contato" class="bg-primary text-white px-8 py-4 rounded-sm font-bold hover:brightness-110 transition">
+							Solicitar Visita Técnica
+						</a>
+					</div>
+				</div>
+				<div class="bg-slate-100 aspect-video rounded-lg overflow-hidden flex items-center justify-center border border-slate-200">
+					<span class="text-slate-400 font-medium">[ Foto da Instalação Principal ]</span>
+				</div>
+			</div>
+		</section>
+
+		<section id="servicos" class="bg-slate-50 py-20">
+			<div class="max-w-7xl mx-auto px-6 mb-10">
+				<h2 class="text-3xl font-bold text-slate-900">Nossos Serviços</h2>
+				<p class="text-slate-500">Soluções completas para sua segurança.</p>
+			</div>
+			<Carousel client:load />
+		</section>
+
+		<section id="marcas" class="py-20 bg-white">
+			<div class="max-w-7xl mx-auto px-6 text-center">
+				<h2 class="text-sm font-semibold text-primary uppercase tracking-widest mb-4">Confiança e Qualidade</h2>
+				<h3 class="text-3xl font-bold text-slate-900 mb-12">Marcas que instalamos e confiamos</h3>
+				
+				<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 items-center opacity-70">
+					
+					<div class="group flex justify-center p-4 filter grayscale hover:grayscale-0 transition-all duration-300">
+						<div class="h-12 w-32 bg-slate-200 rounded flex items-center justify-center text-slate-400 font-bold border border-dashed border-slate-300 group-hover:border-primary">
+							LOGO 01
+						</div>
+					</div>
+
+					<div class="group flex justify-center p-4 filter grayscale hover:grayscale-0 transition-all duration-300">
+						<div class="h-12 w-32 bg-slate-200 rounded flex items-center justify-center text-slate-400 font-bold border border-dashed border-slate-300 group-hover:border-primary">
+							LOGO 02
+						</div>
+					</div>
+
+					<div class="group flex justify-center p-4 filter grayscale hover:grayscale-0 transition-all duration-300">
+						<div class="h-12 w-32 bg-slate-200 rounded flex items-center justify-center text-slate-400 font-bold border border-dashed border-slate-300 group-hover:border-primary">
+							LOGO 03
+						</div>
+					</div>
+
+					<div class="group flex justify-center p-4 filter grayscale hover:grayscale-0 transition-all duration-300">
+						<div class="h-12 w-32 bg-slate-200 rounded flex items-center justify-center text-slate-400 font-bold border border-dashed border-slate-300 group-hover:border-primary">
+							LOGO 04
+						</div>
+					</div>
+
+					<div class="group flex justify-center p-4 filter grayscale hover:grayscale-0 transition-all duration-300">
+						<div class="h-12 w-32 bg-slate-200 rounded flex items-center justify-center text-slate-400 font-bold border border-dashed border-slate-300 group-hover:border-primary">
+							LOGO 05
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+	<Footer /></main>
+</Layout>
